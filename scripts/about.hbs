@@ -1,0 +1,17 @@
+Third-party software notices for simparse
+
+simparse binaries include the following third-party Rust crates. Each crate is
+distributed under its own license, reproduced below together with the crates
+that use it.
+{{#each licenses}}
+
+================================================================================
+{{{name}}} ({{{id}}})
+
+Used by:
+{{#each used_by}}
+- {{{crate.name}}} {{{crate.version}}}{{#if crate.repository}} <{{{crate.repository}}}>{{/if}}
+{{/each}}
+
+{{{text}}}
+{{/each}}

@@ -1,0 +1,26 @@
+[package]
+name = "simparse-core"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+flate2.workspace = true
+hdf5-pure.workspace = true
+quick-xml.workspace = true
+roxmltree = "0.20"
+schemars.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+simparse-hdf5 = { path = "../simparse-hdf5" }
+tempfile.workspace = true
+tar.workspace = true
+thiserror.workspace = true
+walkdir.workspace = true
+zip.workspace = true
+
+[dev-dependencies]
+sha2 = "0.10"
